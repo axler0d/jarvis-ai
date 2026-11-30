@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+state/
+permissions.json
+*.wav
+*.npy
+*.log
+.pytest_cache/
